@@ -21,8 +21,12 @@ describe("blame.init", function()
 		blame.setup()
 
 		local commands = vim.api.nvim_get_commands({})
-		assert.is_not_nil(commands["Blame"])
-		assert.are.equal("Show git blame information and file content side by side.", commands["Blame"].definition)
+		local command = commands["Blame"]
+		assert.is_not_nil(command)
+		assert.are.equal(
+			"Show git blame information and file content side by side.",
+			command.desc or command.definition
+		)
 	end)
 
 	it("applies user options during setup", function()
