@@ -7,7 +7,7 @@ on:
 
 jobs:
   ci:
-    uses: folke/github/.github/workflows/ci.yml@d1cb00f0473c256299c7b35b6e199559366e56bc # main
+    uses: folke/github/.github/workflows/ci.yml@c5ee25504a5b3ddf9dc3a1bd66d226fd854e71e2 # main
     secrets: inherit
     with:
       plugin: blame.nvim
