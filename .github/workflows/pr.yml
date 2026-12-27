@@ -14,5 +14,5 @@ permissions:
 
 jobs:
   pr-title:
-    uses: folke/github/.github/workflows/pr.yml@c5ee25504a5b3ddf9dc3a1bd66d226fd854e71e2 # main
+    uses: folke/github/.github/workflows/pr.yml@122cdbf8d9cac0d2b6525257a773aa91db2565c2 # main
     secrets: inherit
