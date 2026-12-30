@@ -1,5 +1,5 @@
 *blame.nvim.txt*                                               blame.nvim docs
-                                   For Neovim    Last change: 2026 December 19
+                                   For Neovim    Last change: 2026 December 30
 
 ==============================================================================
 Table of Contents                               *blame.nvim-table-of-contents*
